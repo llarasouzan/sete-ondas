@@ -2,6 +2,8 @@
 
 Um ritual de Ano-Novo no navegador. Você escreve na areia o que fica no ano velho, o mar apaga, você pula sete ondas e cada pedido vira fogos no céu.
 
+**[Abrir o Sete Ondas](https://laraemi.github.io/sete-ondas/)**
+
 ![Uma pessoa de branco no mar, à noite, vendo "2027" escrito com fogos](docs/sete-ondas.jpg)
 
 ## O ritual
