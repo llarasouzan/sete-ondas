@@ -1,0 +1,9 @@
+{
+  "name": "sete-ondas",
+  "version": "1.0.0",
+  "description": "Um ritual de Réveillon no navegador: areia, sete ondas e fogos.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": { "start": "node server.mjs", "test": "node --test" }
+}
